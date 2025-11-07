@@ -1,0 +1,13 @@
+# Estimate cook time based on food weight
+food_weight = float(input("Enter food weight (lbs): "))
+food_type = input("Type of food (meat/veggies): ")
+
+# Basic cooking rate
+if food_type.lower() == "meat":
+    time = food_weight * 25
+else:
+    time = food_weight * 15
+
+# Display results
+print("Cook for about", round(time, 1), "minutes.")
+print("Type of time variable:", type(time))
