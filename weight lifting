@@ -1,0 +1,13 @@
+# Estimate lifting strength based on body weight
+body_weight = float(input("Enter your body weight (lbs): "))
+
+# Simple estimate: can lift ~80% of body weight
+lift_estimate = body_weight * 0.8
+
+# Add a bonus if user trains regularly
+train = input("Do you work out often? (yes/no): ")
+if train.lower() == "yes":
+    lift_estimate *= 1.2
+
+print("You can likely lift around", round(lift_estimate, 1), "lbs.")
+print("Type of lift_estimate:", type(lift_estimate))
